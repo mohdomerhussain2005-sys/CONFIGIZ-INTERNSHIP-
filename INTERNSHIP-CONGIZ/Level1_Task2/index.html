@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Task</title>
+    <meta name="description" content="Level 1 Task 2 of the Cognifyz Web Development Internship: colour button, time-based greeting and a BODMAS calculator.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="wrap">
+
+        <header class="page-head">
+            <p class="eyebrow">Level 1 &middot; Task 2</p>
+            <h1>JavaScript Mini Tasks</h1>
+            <!-- Greeting (filled in by script.js) -->
+            <p class="greeting" id="greeting" role="status"></p>
+        </header>
+
+        <div class="grid">
+
+            <!-- Color Change Button -->
+            <section class="panel">
+                <h2>Colour button</h2>
+                <p class="hint">Click the button to change its colour. Click again to change it back.</p>
+                <div class="demo-area">
+                    <button id="colorBtn" class="color-btn" aria-pressed="false">Click Me</button>
+                </div>
+            </section>
+
+            <!-- BODMAS Calculator -->
+            <section class="panel">
+                <h2>BODMAS calculator</h2>
+                <p class="hint">Type an expression or use the keypad. Brackets, then &times; &divide;, then + &minus;.</p>
+
+                <div class="calc">
+                    <label class="sr-only" for="expression">Expression</label>
+                    <input type="text" id="expression" inputmode="decimal" autocomplete="off"
+                    placeholder="Enter Expression like 2+3*4">
+
+                    <h2 id="result" class="result" aria-live="polite"></h2>
+
+                    <div class="keypad" id="keypad">
+                        <button type="button" class="key key-fn" data-action="clear">C</button>
+                        <button type="button" class="key key-fn" data-value="(">(</button>
+                        <button type="button" class="key key-fn" data-value=")">)</button>
+                        <button type="button" class="key key-op" data-value="/" aria-label="divide">&divide;</button>
+
+                        <button type="button" class="key" data-value="7">7</button>
+                        <button type="button" class="key" data-value="8">8</button>
+                        <button type="button" class="key" data-value="9">9</button>
+                        <button type="button" class="key key-op" data-value="*" aria-label="multiply">&times;</button>
+
+                        <button type="button" class="key" data-value="4">4</button>
+                        <button type="button" class="key" data-value="5">5</button>
+                        <button type="button" class="key" data-value="6">6</button>
+                        <button type="button" class="key key-op" data-value="-" aria-label="minus">&minus;</button>
+
+                        <button type="button" class="key" data-value="1">1</button>
+                        <button type="button" class="key" data-value="2">2</button>
+                        <button type="button" class="key" data-value="3">3</button>
+                        <button type="button" class="key key-op" data-value="+" aria-label="plus">+</button>
+
+                        <button type="button" class="key" data-value="0">0</button>
+                        <button type="button" class="key" data-value=".">.</button>
+                        <button type="button" class="key key-fn" data-action="back" aria-label="delete last character">&#9003;</button>
+                        <button type="button" class="key key-eq" onclick="calculate()">Calculate</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <meta name="description" content="Level 2 Task 2 of the Cognifyz Web Development Internship: a responsive page with a hamburger menu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav aria-label="Main">
+
+        <div class="nav-inner">
+
+            <a class="logo" href="#">
+                My Website
+            </a>
+
+            <!-- Hamburger -->
+            <button class="menu" id="menuBtn" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="content">
+
+            <span class="eyebrow">Level 2 &middot; Task 2</span>
+
+            <h1>Responsive Webpage</h1>
+
+            <p>
+                This webpage changes layout based on screen size.
+            </p>
+
+            <!-- Shows which layout is active (set by the media queries in style.css) -->
+            <p class="breakpoint" aria-hidden="true"></p>
+
+        </section>
+
+        <section class="layouts" id="about">
+
+            <article class="layout-card">
+                <div class="screen screen-desktop"><i></i><i></i><i></i></div>
+                <h2>Desktop</h2>
+                <p>Above 1024px: links sit in the bar and these cards line up in three columns.</p>
+            </article>
+
+            <article class="layout-card">
+                <div class="screen screen-tablet"><i></i><i></i></div>
+                <h2>Tablet</h2>
+                <p>769px to 1024px: the cards wrap into two columns.</p>
+            </article>
+
+            <article class="layout-card" id="contact">
+                <div class="screen screen-phone"><i></i></div>
+                <h2>Mobile</h2>
+                <p>768px and below: the links fold into the &#9776; menu and the cards stack.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

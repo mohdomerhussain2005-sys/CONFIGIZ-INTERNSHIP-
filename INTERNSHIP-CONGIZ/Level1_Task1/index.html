@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Task 1</title>
+    <meta name="description" content="Level 1 Task 1 of the Cognifyz Web Development Internship: a basic HTML page with navigation, image and form.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <header class="site-header">
+        <div class="wrap nav-row">
+            <a class="brand" href="#home">My Webpage<span>.</span></a>
+            <nav aria-label="Main">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="home" class="wrap">
+
+        <section class="hero">
+            <div id="about" class="hero-text">
+                <p class="eyebrow">Level 1 &middot; Task 1</p>
+                <h1>Welcome to My Webpage</h1>
+                <p class="lead">
+                    This is my Level 1 Task 1 project for the Cognifyz Web Development Internship.
+                </p>
+            </div>
+
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=70"
+                     width="1000" height="750"
+                     alt="Close-up of a green circuit board with microchips">
+            </div>
+        </section>
+
+        <!-- Simple Form -->
+        <section id="contact" class="form-card">
+            <div>
+                <h2>Say hello</h2>
+                <p>Type your name and press Submit.</p>
+            </div>
+
+            <form id="nameForm">
+                <label for="name">Your name</label>
+                <div class="field-row">
+                    <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+                    <button type="submit" class="btn">Submit</button>
+                </div>
+                <p class="form-msg" id="formMsg" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <script>
+        // Show a thank-you message instead of reloading the page
+        document.getElementById("nameForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value.trim();
+            document.getElementById("formMsg").textContent = "Thanks, " + name + "! Your name was submitted.";
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
